@@ -1,0 +1,17 @@
+{
+  "name": "voter-assistant",
+  "version": "1.0.0",
+  "description": "CivicGuide Election Assistant",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx -y serve .",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
+  }
+}
