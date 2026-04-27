@@ -1,2 +1,1 @@
-# civic-
-voter
+easy understanding
